@@ -1,0 +1,84 @@
+{
+  "placeholderImages": [
+    {
+      "id": "prod_1",
+      "description": "A stylish wireless headphone",
+      "imageUrl": "https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWFkcGhvbmV8ZW58MHx8fHwxNzYyNDYyNDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphone"
+    },
+    {
+      "id": "prod_2",
+      "description": "A modern smartwatch",
+      "imageUrl": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzbWFydHdhdGNofGVufDB8fHx8fDE3NjIzNTMwNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "prod_3",
+      "description": "A sleek laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MXwxfHNlYXJjaHwxfHxsYXB0b3B8ZW58MHx8fHwxNzYyMzQ2MzQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop"
+    },
+    {
+      "id": "prod_4",
+      "description": "A professional camera",
+      "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYW1lcmF8ZW58MHx8fHwxNzYyNDMyNDc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camera"
+    },
+    {
+      "id": "prod_5",
+      "description": "A comfortable ergonomic mouse",
+      "imageUrl": "https://images.unsplash.com/photo-1613141411244-0e4ac259d217?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW91c2V8ZW58MHx8fHwxNzYyNDA2MjM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mouse"
+    },
+    {
+      "id": "prod_6",
+      "description": "A mechanical keyboard",
+      "imageUrl": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxrZXlib2FyZHxlbnwwfHx8fDE3NjI0MDYyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "keyboard"
+    },
+    {
+      "id": "prod_7",
+      "description": "A large ultrawide monitor",
+      "imageUrl": "https://images.unsplash.com/photo-1590212151175-e58edd96185b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9uaXRvcnxlbnwwfHx8fDE3NjI0NjI0NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "monitor"
+    },
+    {
+      "id": "prod_8",
+      "description": "A portable bluetooth speaker",
+      "imageUrl": "https://images.unsplash.com/photo-1608538770329-65941f62f9f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGVha2VyfGVufDB8fHx8MTc2MjM3MTc2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "speaker"
+    },
+    {
+      "id": "prod_9",
+      "description": "A comfortable office chair",
+      "imageUrl": "https://images.unsplash.com/photo-1612372606404-0ab33e7187ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3NjIzODk3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "prod_10",
+      "description": "A modern backpack",
+      "imageUrl": "https://images.unsplash.com/photo-1592388748465-8c4dca8dd703?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYWNrcGFja3xlbnwwfHx8fDE3NjIzNDA4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack"
+    }
+  ],
+  "heroImages": [
+    {
+      "id": "hero_1",
+      "description": "Woman shopping online using a laptop and credit card",
+      "imageUrl": "https://cdn.pixabay.com/photo/2020/05/25/17/03/shopping-5219711_1280.jpg",
+      "imageHint": "online shopping"
+    },
+    {
+      "id": "hero_2",
+      "description": "Stylish clothing hanging on a rack",
+      "imageUrl": "https://cdn.pixabay.com/photo/2016/11/22/19/08/hangers-1850082_1280.jpg",
+      "imageHint": "fashion clothing"
+    },
+    {
+      "id": "hero_3",
+      "description": "Happy woman with shopping bags",
+      "imageUrl": "https://cdn.pixabay.com/photo/2017/08/06/17/58/people-2594688_1280.jpg",
+      "imageHint": "happy shopper"
+    }
+  ]
+}
